@@ -1,0 +1,20 @@
+[package]
+name = "laraload"
+description = "A Payload-inspired content and application platform for Laravel for Rust."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme = "../../README.md"
+# `dist/` holds the admin bundle that `packages/admin` builds; the crate embeds it.
+include = ["src/**", "dist/**", "build.rs", "Cargo.toml"]
+
+[dependencies]
+laravel-rust = { workspace = true, features = ["inertia"] }
+
+[dev-dependencies]
+tokio.workspace = true
+
+[lints]
+workspace = true

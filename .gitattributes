@@ -1,0 +1,2 @@
+# The admin bundle is built from packages/admin: keep it out of diffs and language stats.
+crates/laraload/dist/** linguist-generated=true -diff
