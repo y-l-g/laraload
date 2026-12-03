@@ -1,0 +1,22 @@
+[package]
+name = "laraload-demo"
+description = "A Laravel for Rust application that runs Laraload, for developing and trying it."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+# Laravel discovers configuration sections in the application's `app` library.
+[lib]
+name = "app"
+
+[dependencies]
+laraload.workspace = true
+laravel-rust = { workspace = true, default-features = true, features = ["database-postgres"] }
+
+[dev-dependencies]
+tokio.workspace = true
+
+[lints]
+workspace = true

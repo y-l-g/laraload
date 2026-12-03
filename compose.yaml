@@ -1,0 +1,19 @@
+# PostgreSQL for the demo and its tests: `docker compose up -d`.
+services:
+    postgres:
+        image: postgres:18-alpine
+        environment:
+            POSTGRES_PASSWORD: password
+            POSTGRES_DB: laraload
+        ports:
+            - '5432:5432'
+        volumes:
+            - postgres:/var/lib/postgresql
+        healthcheck:
+            test: ['CMD', 'pg_isready', '-U', 'postgres']
+            interval: 5s
+            timeout: 5s
+            retries: 10
+
+volumes:
+    postgres:

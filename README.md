@@ -150,6 +150,10 @@ your `resources/js/laraload/` directory. You never fork the admin.
 - PostgreSQL 15+
 - Node 22+, only when you add custom admin components
 
+## Contributing
+
+[CONTRIBUTING.md](CONTRIBUTING.md) covers the repository layout, running the demo and the checks.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
